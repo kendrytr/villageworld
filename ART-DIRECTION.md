@@ -1,0 +1,14 @@
+# Art direction / creative foundation
+## Reference interpretation
+The nine supplied paintings emphasize enclosed natural spaces, reflected water, dappled foliage, weathered buildings, ordinary domestic tasks, children in natural surroundings, farm animals and restrained greens, ochres and muted reds. Several depict European architecture; the game borrows the mood rather than the specific buildings or compositions. Original reference art is not included because its distribution rights are unknown.
+
+## World identity
+A fictional village on a lane in late eighteenth-century Virginia, inspired by Williamsburg but not a reconstruction. Clapboard cottages, brick buildings, sash windows, shutters, kitchen gardens, wooden fences, craft rooms, slate and wood-like roof textures. Quiet late-summer daylight; restrained palette: forest #304637, parchment #f5edd9, muted leaf #657749, brick #9f6b53, weathered wood #6e573d. Avoid exaggerated fantasy or modern technology in scenes. Use first-person child-height viewpoints; no visible player avatar is required.
+
+Williamsburg research: https://www.colonialwilliamsburg.org/discover/historic-area/ ; https://www.colonialwilliamsburg.org/discover/historic-area/historic-places/ ; https://www.colonialwilliamsburg.org/discover/resource-hub/timelines/gardens-of-cw/ . The real colonial society included enslaved people, free Black residents, and Indigenous peoples; the fictional peaceful play setting must not be represented as a complete or accurate account of that period. Future historical lessons require qualified review and age-appropriate context.
+
+## Original world concept
+The lane connects an orchard, Reed's Workshop, a kitchen garden and a reading room. The first adventure, The Afternoon Gathering, connects gathering food, helping a neighbor, caring for living things and a shared story about generosity. Future ideas: a carpenter's workshop (measurement), a print shop (letters and storytelling), a community map and delivery trail (directions), a naturalist's notebook (observation), and a music room (rhythm). Seasonal community projects can connect items to actual use, without rewards for academic compliance.
+
+## Current visual fidelity
+The prototype uses original scalable procedural illustrations rather than final cinematic art. They share palette, architectural motifs and a consistent environmental scale, but they do not meet the 90% cinematic realism target. For production, commission or generate separately licensed, high-resolution scenes and isolated props, with consistent camera position, lens, shadow direction and scale; use layered foreground masks, sprite animations and true depth relationships. Do not crop the supplied screenshots into game assets. The current bird is a simple ambient motion indicator, not a finished naturalistic animal. Character appearances and full animation are not implemented.

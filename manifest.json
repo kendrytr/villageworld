@@ -1,0 +1,108 @@
+{
+  "scenes": [
+    {
+      "id": "village",
+      "asset": "assets/village.svg",
+      "dimensions": [
+        1800,
+        900
+      ],
+      "anchors": [
+        {
+          "id": "orchard",
+          "x": 0.12,
+          "y": 0.54
+        },
+        {
+          "id": "letters",
+          "x": 0.43,
+          "y": 0.55
+        },
+        {
+          "id": "garden",
+          "x": 0.72,
+          "y": 0.55
+        },
+        {
+          "id": "story",
+          "x": 0.89,
+          "y": 0.53
+        }
+      ]
+    },
+    {
+      "id": "orchard",
+      "asset": "assets/orchard.svg",
+      "dimensions": [
+        900,
+        650
+      ],
+      "interactiveLayout": "responsive DOM overlay",
+      "layers": [
+        "background",
+        "interactive props",
+        "dialogue UI"
+      ]
+    },
+    {
+      "id": "letters",
+      "asset": "assets/letters.svg",
+      "dimensions": [
+        900,
+        650
+      ],
+      "interactiveLayout": "responsive DOM overlay",
+      "layers": [
+        "background",
+        "interactive props",
+        "dialogue UI"
+      ]
+    },
+    {
+      "id": "garden",
+      "asset": "assets/garden.svg",
+      "dimensions": [
+        900,
+        650
+      ],
+      "interactiveLayout": "responsive DOM overlay",
+      "layers": [
+        "background",
+        "interactive props",
+        "dialogue UI"
+      ]
+    },
+    {
+      "id": "story",
+      "asset": "assets/story.svg",
+      "dimensions": [
+        900,
+        650
+      ],
+      "interactiveLayout": "responsive DOM overlay",
+      "layers": [
+        "background",
+        "interactive props",
+        "dialogue UI"
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "apple",
+      "asset": "assets/apple.svg",
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    {
+      "id": "basket",
+      "asset": "assets/basket.svg",
+      "dimensions": [
+        160,
+        110
+      ]
+    }
+  ]
+}

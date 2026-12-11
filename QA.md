@@ -1,0 +1,14 @@
+# QA and known limitations — v0.1.0
+## Verified in this environment
+- All JavaScript source files pass Node syntax checks.
+- Automated tests verify lesson identifiers, data structure, profile switching, saved-state behavior, guided reset, record aggregation, and profile erasure with an in-memory localStorage substitute.
+- Manifest, cached file paths, asset references, and packaging checked programmatically.
+
+## Blocked / unverified
+The available Chromium browser is subject to a managed navigation block; opening the local HTTP server produced ERR_BLOCKED_BY_ADMINISTRATOR. The browser smoke test is included but did not execute the gameplay flow here. Mobile/desktop layout, actual pointer events, touch gestures, browser speech, service-worker offline reload, installation, audio and screenshots therefore remain unverified. Do not interpret the source checks as an end-to-end QA pass. Run `python tests/smoke.py` with Playwright and Chromium installed and a local server on port 8765 (adjust executable path if needed). Test on a real phone and desktop before distributing.
+
+## Implemented in source, not certified by browser tests
+Four connected learning activities; tap/drag apple collection and picture sorting; garden sequence with timer; read-aloud pages and word replay (word highlighting depends on TTS boundary support); profile-specific local progress and resume; manual intro skip/replay; independent practice; parent report; settings and reset/delete confirmation; responsive layouts; install manifest and cache service worker. The intro is four manually advanced panels rather than a 60–90 second timed cinematic. No formal mastery assessment. The plant model compresses time and focuses on light and water, not all plant requirements. Story illustrations reuse environment artwork, without character art. World navigation is panoramic panning, not a walkable 3D simulation. Music is a simple optional original synthesized melody; no environmental sound effects yet. No standalone phoneme recording (temporary TTS reads whole example words). No complete objective prerequisites graph or complete standards crosswalk yet. No handwriting system, decodable book library, detailed historic instruction, economy, fully animated inhabitants, seasons, or full-year lesson collection. Free activities are replayable but world state is limited to simple flags; not a complete simulation.
+
+## Next release acceptance criteria
+Playtest with adult supervision, fix input/layout defects on real mobile devices; replace prototype art with consistent cinematic layers; expand guided instruction and independent practice; add handwriting stroke tracing; create verified phoneme recordings, and original read-aloud illustrations. Then expand world interactions and add historically reviewed social studies. Build a standards-level crosswalk and a larger curriculum-supplement collection before claiming broad coverage.
